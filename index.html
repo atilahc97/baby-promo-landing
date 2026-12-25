@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baby Promo Club — Ofertas e Cupons pro seu Bebê no WhatsApp</title>
+  <meta name="description" content="Fraldas, lenços, brinquedos e enxoval com até 80% OFF. Entre de graça no grupo Baby Promo Club no WhatsApp e economize todo dia." />
+  <link rel="icon" type="image/png" href="favicon.png" />
+
+  <!-- Open Graph / WhatsApp Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Baby Promo Club 🧸 — Economize até 80% nos itens do seu bebê" />
+  <meta property="og:description" content="Fraldas, lenços, higiene, brinquedos e enxoval com preço real de promoção — enviados de graça no seu WhatsApp." />
+  <meta property="og:url" content="https://babypromo.ofertasclt.com.br" />
+  <meta property="og:image" content="https://babypromo.ofertasclt.com.br/img/avatar-ursinho.webp" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1174321578653503');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1174321578653503&ev=PageView&noscript=1" alt="" /></noscript>
+
+  <style>
+    :root {
+      --bg: #FFFCF7;
+      --bg-warm: #F8F2E8;
+      --card: #FFFFFF;
+      --ink: #2B394A;
+      --ink-soft: #5D6C7E;
+      --pink: #E64980;
+      --pink-soft: #FDE8F0;
+      --green: #22C55E;
+      --green-dark: #16A34A;
+      --green-soft: #ECFDF3;
+      --green-border: #86EFAC;
+      --blue-soft: #E0F2FE;
+      --yellow-soft: #FEF3C7;
+      --lilac-soft: #F3E8FF;
+      --border: #EFE6D8;
+      --shadow: 0 10px 30px rgba(43, 57, 74, 0.07);
+      --shadow-green: 0 10px 24px rgba(34, 197, 94, 0.30);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(245, 161, 196, 0.22) 0, transparent 28%),
+        radial-gradient(circle at 88% 12%, rgba(143, 203, 234, 0.22) 0, transparent 30%),
+        radial-gradient(circle at 80% 55%, rgba(255, 224, 138, 0.22) 0, transparent 32%),
+        radial-gradient(circle at 15% 75%, rgba(169, 227, 195, 0.22) 0, transparent 30%);
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Fredoka', 'Nunito', sans-serif;
+      letter-spacing: -0.01em;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* HERO */
+    .hero {
+      padding: 28px 0 18px;
+      text-align: center;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #fff;
+      border: 1.5px solid var(--border);
+      padding: 6px 14px 6px 7px;
+      border-radius: 999px;
+      box-shadow: 0 4px 14px rgba(43, 57, 74, 0.05);
+      margin-bottom: 16px;
+    }
+    .brand-pill img {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .brand-pill span {
+      font-family: 'Fredoka', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--ink);
+    }
+
+    .live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--green-soft);
+      color: #15803D;
+      border: 1px solid #BBF7D0;
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.22);
+      animation: pulseDot 1.8s infinite;
+    }
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.2); opacity: 0.7; }
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 8vw, 46px);
+      line-height: 1.08;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+    .hero h1 .destaque {
+      color: var(--pink);
+      font-style: italic;
+    }
+
+    .hero-sub {
+      font-size: 16px;
+      color: var(--ink-soft);
+      max-width: 490px;
+      margin: 0 auto 14px;
+      font-weight: 600;
+    }
+
+    .free-strip {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: #fff;
+      border: 1.5px solid #D1FAE5;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      color: var(--ink-soft);
+      font-weight: 700;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.03);
+    }
+    .free-strip strong {
+      color: #15803D;
+      font-weight: 900;
+    }
+
+    /* MARQUEE DE CATEGORIAS */
+    .marquee-wrap {
+      overflow: hidden;
+      margin: 20px 0 22px;
+      mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+    }
+    .marquee-track {
+      display: flex;
+      gap: 10px;
+      width: max-content;
+      animation: marquee 24s linear infinite;
+    }
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+    .cat-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #fff;
+      border: 1.5px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--ink);
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(43, 57, 74, 0.04);
+    }
+
+    /* CARD PRINCIPAL WHATSAPP */
+    .card-wa {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 28px;
+      padding: 24px 20px 22px;
+      box-shadow: var(--shadow);
+      text-align: center;
+      position: relative;
+    }
+    .card-wa-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .card-wa-sub {
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .wa-profile {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 12px 16px;
+      margin-bottom: 16px;
+      text-align: left;
+    }
+    .wa-profile img {
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #fff;
+      box-shadow: 0 4px 12px rgba(43, 57, 74, 0.12);
+      flex-shrink: 0;
+    }
+    .wa-profile-name {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+    .wa-profile-meta {
+      font-size: 13px;
+      color: var(--ink-soft);
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    .btn-wa {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 16px 22px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #25D366 0%, #16A34A 100%);
+      color: #fff;
+      font-family: 'Fredoka', 'Nunito', sans-serif;
+      font-size: 19px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: var(--shadow-green);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-wa:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.04);
+      box-shadow: 0 14px 28px rgba(34, 197, 94, 0.36);
+    }
+    .btn-wa:active {
+      transform: translateY(0);
+    }
+    .btn-wa svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+
+    /* BOX DE PASSOS (PRINT 2) */
+    .steps-box {
+      margin-top: 20px;
+      border: 2px dashed var(--green-border);
+      background: #FBFDF9;
+      border-radius: 22px;
+      padding: 18px 18px 16px;
+      text-align: left;
+    }
+    .steps-title {
+      font-size: 16px;
+      font-weight: 900;
+      color: var(--ink);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .step-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .step-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+      font-weight: 700;
+      line-height: 1.38;
+    }
+    .step-item strong {
+      color: var(--ink);
+      font-weight: 900;
+    }
+    .step-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #6EE7B7, #22C55E);
+      color: #fff;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 10px rgba(34, 197, 94, 0.25);
+    }
+    .pill-entrar {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #25D366, #16A34A);
+      color: #fff;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 3px 13px;
+      border-radius: 999px;
+      margin: 0 2px;
+      box-shadow: 0 4px 10px rgba(34, 197, 94, 0.28);
+      vertical-align: middle;
+    }
+
+    /* SECAO PROMOS REAIS (PRINT 3) */
+    .sec {
+      padding: 40px 0 10px;
+      text-align: center;
+    }
+    .sec-title {
+      font-size: clamp(25px, 6vw, 32px);
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+    .sec-title .destaque {
+      color: var(--pink);
+      font-style: italic;
+    }
+    .sec-sub {
+      font-size: 14.5px;
+      color: var(--ink-soft);
+      font-weight: 600;
+      max-width: 440px;
+      margin: 0 auto 22px;
+    }
+
+    .promos-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      text-align: left;
+    }
+    .promo-card {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: 22px;
+      padding: 12px;
+      box-shadow: 0 8px 22px rgba(43, 57, 74, 0.06);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease;
+    }
+    .promo-card:hover {
+      transform: translateY(-2px);
+    }
+    .promo-img-box {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+      border: 1px solid #F4EFE6;
+    }
+    .promo-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      padding: 6px;
+    }
+    .promo-name {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.22;
+      margin-bottom: 3px;
+    }
+    .promo-detail {
+      font-size: 12.5px;
+      color: var(--ink-soft);
+      font-weight: 700;
+      margin-bottom: 8px;
+      flex: 1;
+    }
+    .promo-price {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--pink);
+      line-height: 1;
+    }
+    .promo-price .rs {
+      font-size: 14px;
+      margin-right: 2px;
+    }
+
+    .promos-note {
+      font-size: 12.5px;
+      color: #8290A0;
+      font-weight: 600;
+      margin: 16px auto 18px;
+      max-width: 460px;
+    }
+
+    /* COMPARTILHAR */
+    .share-card {
+      margin-top: 34px;
+      background: linear-gradient(135deg, #FFF5F8 0%, #FFFBF2 100%);
+      border: 1.5px solid #FBCFE8;
+      border-radius: 26px;
+      padding: 26px 20px;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(230, 73, 128, 0.06);
+    }
+    .share-emoji {
+      font-size: 32px;
+      margin-bottom: 6px;
+    }
+    .share-card h2 {
+      font-size: 23px;
+      color: var(--ink);
+      margin-bottom: 8px;
+      line-height: 1.2;
+    }
+    .share-card h2 .destaque {
+      color: var(--pink);
+      font-style: italic;
+    }
+    .share-card p {
+      font-size: 14.5px;
+      color: var(--ink-soft);
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .btn-share {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: #fff;
+      color: var(--pink);
+      border: 2px solid #F9A8D4;
+      padding: 12px 22px;
+      border-radius: 16px;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .btn-share:hover {
+      background: #FDF2F8;
+      transform: translateY(-1px);
+    }
+    .share-hint {
+      font-size: 12px;
+      color: #8A96A6;
+      margin-top: 10px;
+      font-weight: 600;
+    }
+
+    /* CTA FINAL */
+    .final-cta {
+      margin-top: 34px;
+      background: #fff;
+      border: 2px solid var(--border);
+      border-radius: 26px;
+      padding: 28px 20px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    .final-cta h2 {
+      font-size: 26px;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .final-cta p {
+      font-size: 15px;
+      color: var(--ink-soft);
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    /* RODAPE */
+    footer {
+      text-align: center;
+      padding: 28px 0 36px;
+      font-size: 12.5px;
+      color: #8592A2;
+      font-weight: 600;
+    }
+    footer .links {
+      margin-top: 8px;
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    footer a, footer button {
+      background: none;
+      border: none;
+      color: var(--ink-soft);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    /* MODAL PRIVACIDADE */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(24, 32, 42, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 100;
+      backdrop-filter: blur(4px);
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: #fff;
+      border-radius: 24px;
+      max-width: 480px;
+      width: 100%;
+      padding: 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.22);
+      text-align: left;
+    }
+    .modal-box h3 {
+      font-size: 20px;
+      margin-bottom: 12px;
+      color: var(--ink);
+    }
+    .modal-box p {
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+    .modal-close {
+      margin-top: 8px;
+      width: 100%;
+      padding: 11px;
+      border-radius: 14px;
+      background: var(--ink);
+      color: #fff;
+      border: none;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    @media (max-width: 440px) {
+      .promos-grid { gap: 10px; }
+      .promo-card { padding: 10px; border-radius: 18px; }
+      .promo-name { font-size: 14.5px; }
+      .promo-price { font-size: 19px; }
+      .card-wa { padding: 20px 15px; }
+      .steps-box { padding: 15px 14px; }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="brand-pill">
+        <img src="img/avatar-ursinho.webp" alt="Baby Promo Club" />
+        <span>Baby Promo Club 🧸</span>
+      </div>
+      <br />
+      <div class="live-badge">
+        <span class="live-dot"></span>
+        Achadinhos atualizados o dia todo ✨
+      </div>
+
+      <h1>Economize até <span class="destaque">80%</span> nos itens do seu bebê</h1>
+      <p class="hero-sub">
+        Fraldas, lenços, higiene, brinquedos e enxoval com preço real de promoção — enviados direto no seu WhatsApp.
+      </p>
+
+      <div class="free-strip">
+        <strong>💚 Acesso 100% gratuito</strong> · sem cadastro e sem mensalidade
+      </div>
+    </section>
+  </main>
+
+  <!-- MARQUEE DE CATEGORIAS -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="cat-chip">🍼 Fraldas</span>
+      <span class="cat-chip">🧻 Lenços umedecidos</span>
+      <span class="cat-chip">🧸 Brinquedos</span>
+      <span class="cat-chip">🧺 Enxoval</span>
+      <span class="cat-chip">🛁 Banho &amp; Higiene</span>
+      <span class="cat-chip">🚼 Carrinhos</span>
+      <span class="cat-chip">🥣 Alimentação</span>
+      <span class="cat-chip">👕 Roupinhas</span>
+      <span class="cat-chip">🍼 Fraldas</span>
+      <span class="cat-chip">🧻 Lenços umedecidos</span>
+      <span class="cat-chip">🧸 Brinquedos</span>
+      <span class="cat-chip">🧺 Enxoval</span>
+      <span class="cat-chip">🛁 Banho &amp; Higiene</span>
+      <span class="cat-chip">🚼 Carrinhos</span>
+      <span class="cat-chip">🥣 Alimentação</span>
+      <span class="cat-chip">👕 Roupinhas</span>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <!-- CARD PRINCIPAL WHATSAPP -->
+    <section class="card-wa" id="entrar">
+      <h2 class="card-wa-title">Participe do Baby Promo Club 👇</h2>
+      <p class="card-wa-sub">Grupo gratuito de ofertas e cupons selecionados</p>
+
+      <div class="wa-profile">
+        <img src="img/avatar-ursinho.webp" alt="Baby Promo Club" />
+        <div>
+          <div class="wa-profile-name">Baby Promo Club 🧸🛒</div>
+          <div class="wa-profile-meta">WhatsApp · Grupo VIP de Ofertas &amp; Cupons</div>
+        </div>
+      </div>
+
+      <a
+        href="https://chat.whatsapp.com/FeHSeqwoejCAyqqaHnfezO?s=cl&p=a&iam=2"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-wa js-wa-cta"
+      >
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16.01 3C8.83 3 3 8.82 3 16c0 2.53.73 4.98 2.11 7.1L3.6 29l6.08-1.58A12.94 12.94 0 0 0 16.01 29C23.18 29 29 23.18 29 16S23.18 3 16.01 3zm7.6 18.37c-.32.9-1.87 1.72-2.6 1.83-.67.1-1.52.14-2.46-.16-.57-.18-1.3-.43-2.24-.83-3.94-1.7-6.51-5.67-6.71-5.93-.2-.26-1.6-2.13-1.6-4.07 0-1.94 1.01-2.89 1.37-3.28.36-.39.79-.49 1.05-.49.26 0 .52 0 .75.01.24.01.56-.09.88.67.32.77 1.1 2.69 1.2 2.89.1.2.16.43.03.69-.13.26-.2.43-.39.66-.2.23-.41.51-.59.69-.2.2-.4.41-.17.8.23.39 1.02 1.68 2.19 2.72 1.5 1.34 2.77 1.75 3.16 1.95.39.2.62.16.85-.1.23-.26.98-1.14 1.24-1.53.26-.39.52-.33.88-.2.36.13 2.28 1.08 2.67 1.27.39.2.65.29.75.46.1.16.1.95-.22 1.85z"/>
+        </svg>
+        ENTRAR NO GRUPO
+      </a>
+
+      <!-- PASSO A PASSO -->
+      <div class="steps-box">
+        <div class="steps-title">💚 Como funciona (leva 10 segundos):</div>
+        <ol class="step-list">
+          <li class="step-item">
+            <span class="step-num">1</span>
+            <span>Toque no <strong>botão verde</strong> logo acima ☝️</span>
+          </li>
+          <li class="step-item">
+            <span class="step-num">2</span>
+            <span>No WhatsApp, confirme tocando em <span class="pill-entrar">Entrar</span></span>
+          </li>
+          <li class="step-item">
+            <span class="step-num">3</span>
+            <span>Deixe o <strong>sininho ativo</strong> 🔔 para aproveitar os cupons relâmpago</span>
+          </li>
+          <li class="step-item">
+            <span class="step-num">4</span>
+            <span>Ou, se preferir, <strong>silencie o grupo</strong> e olhe as ofertas quando tiver um tempinho 🤍</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROMOS REAIS -->
+    <section class="sec" id="ofertas">
+      <h2 class="sec-title">Exemplos reais que <span class="destaque">já saíram por lá</span></h2>
+      <p class="sec-sub">
+        Promoções verificadas nas maiores lojas do Brasil. Como o estoque acaba rápido, quem está no grupo aproveita primeiro.
+      </p>
+
+      <div class="promos-grid">
+        <!-- 1. Print 7 (primeira conforme pedido: R$ 89,90 e 0,83 a tira) -->
+        <article class="promo-card">
+          <div class="promo-img-box">
+            <img src="img/promo-1-pampers.webp" alt="Fralda Pampers Confort Sec M 108 Unidades" loading="lazy" />
+          </div>
+          <h3 class="promo-name">Pampers Confort Sec M</h3>
+          <p class="promo-detail">108 fraldas · R$ 0,83 a tira</p>
+          <div class="promo-price"><span class="rs">R$</span>89,90</div>
+        </article>
+
+        <!-- 2. Print 5 -->
+        <article class="promo-card">
+          <div class="promo-img-box">
+            <img src="img/promo-2-personal.webp" alt="Fralda Personal Baby Protect & Sec M 90 Unidades" loading="lazy" />
+          </div>
+          <h3 class="promo-name">Personal Baby Protect &amp; Sec M</h3>
+          <p class="promo-detail">90 fraldas · R$ 0,65 a tira</p>
+          <div class="promo-price"><span class="rs">R$</span>58,62</div>
+        </article>
+
+        <!-- 3. Print 6 -->
+        <article class="promo-card">
+          <div class="promo-img-box">
+            <img src="img/promo-3-patinete.webp" alt="Patinete Infantil 3 Rodas com LED Dobrável" loading="lazy" />
+          </div>
+          <h3 class="promo-name">Patinete Infantil com LED</h3>
+          <p class="promo-detail">3 rodas, dobrável e ajustável</p>
+          <div class="promo-price"><span class="rs">R$</span>39,92</div>
+        </article>
+
+        <!-- 4. Print 8 -->
+        <article class="promo-card">
+          <div class="promo-img-box">
+            <img src="img/promo-4-cadeira.webp" alt="Cadeira de Alimentação Portátil Berry 3 em 1 Multikids" loading="lazy" />
+          </div>
+          <h3 class="promo-name">Cadeira de Alimentação Berry</h3>
+          <p class="promo-detail">Multikids 3 em 1, portátil</p>
+          <div class="promo-price"><span class="rs">R$</span>161,50</div>
+        </article>
+      </div>
+
+      <p class="promos-note">
+        Preços registrados no momento de cada oferta (algumas com cupom). Os valores podem variar conforme o estoque das lojas.
+      </p>
+
+      <a
+        href="https://chat.whatsapp.com/FeHSeqwoejCAyqqaHnfezO?s=cl&p=a&iam=2"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-wa js-wa-cta"
+      >
+        Quero receber as próximas ofertas 🧸
+      </a>
+    </section>
+
+    <!-- INDICAR PRA UMA AMIGA -->
+    <section class="share-card">
+      <div class="share-emoji">💕</div>
+      <h2>Tem alguma amiga com <span class="destaque">bebê em casa?</span></h2>
+      <p>Compartilhe o clube com ela — economizar em fralda toda semana é o melhor presente.</p>
+      <a
+        href="https://api.whatsapp.com/send?text=Olha%20esse%20clube%20de%20ofertas%20de%20fraldas%20e%20itens%20de%20beb%C3%AA%20no%20WhatsApp%20(100%25%20gr%C3%A1tis)%3A%20https%3A%2F%2Fbabypromo.ofertasclt.com.br"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-share"
+      >
+        💌 Enviar para uma amiga
+      </a>
+      <div class="share-hint">Abre o WhatsApp para você escolher com quem compartilhar.</div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="final-cta">
+      <h2>Bora economizar nas próximas compras?</h2>
+      <p>Entre grátis, teste por alguns dias e saia quando quiser — sem compromisso.</p>
+      <a
+        href="https://chat.whatsapp.com/FeHSeqwoejCAyqqaHnfezO?s=cl&p=a&iam=2"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-wa js-wa-cta"
+      >
+        Entrar no Baby Promo Club 💚
+      </a>
+    </section>
+
+    <footer>
+      <div>© 2026 <strong>Baby Promo Club</strong> · Feito com ❤️ pra quem ama economizar</div>
+      <div class="links">
+        <button type="button" id="abrir-privacidade">Política de Privacidade</button>
+        <a href="https://chat.whatsapp.com/FeHSeqwoejCAyqqaHnfezO?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer">Grupo WhatsApp</a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- MODAL POLITICA DE PRIVACIDADE -->
+  <div class="modal-backdrop" id="modal-privacidade" role="dialog" aria-modal="true" aria-labelledby="priv-titulo">
+    <div class="modal-box">
+      <h3 id="priv-titulo">Política de Privacidade</h3>
+      <p>Este site não possui cadastro e não solicita nome, telefone, e-mail nem dados de pagamento.</p>
+      <p>Utilizamos o Pixel da Meta (cookies) apenas para medir visitas e cliques nos botões de entrada no grupo e otimizar nossas campanhas.</p>
+      <p>Ao entrar no grupo do WhatsApp, aplicam-se as políticas de privacidade do próprio aplicativo. Você pode silenciar ou sair do grupo a qualquer momento.</p>
+      <p>As ofertas divulgadas direcionam para lojas parceiras oficiais (Amazon, Mercado Livre, Shopee e Magalu). Podemos receber comissão pelas compras qualificadas, sem nenhum custo extra para você.</p>
+      <button type="button" class="modal-close" id="fechar-privacidade">Entendi</button>
+    </div>
+  </div>
+
+  <script>
+    // Evento de conversao no Meta Pixel ao clicar nos botoes do WhatsApp
+    document.querySelectorAll('.js-wa-cta').forEach(function (el) {
+      el.addEventListener('click', function () {
+        if (typeof window.fbq === 'function') {
+          window.fbq('track', 'Lead', { content_name: 'Baby Promo Club WhatsApp' });
+        }
+      });
+    });
+
+    // Modal de privacidade
+    var modal = document.getElementById('modal-privacidade');
+    document.getElementById('abrir-privacidade').addEventListener('click', function () {
+      modal.classList.add('open');
+    });
+    document.getElementById('fechar-privacidade').addEventListener('click', function () {
+      modal.classList.remove('open');
+    });
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal) modal.classList.remove('open');
+    });
+  </script>
+</body>
+</html>
